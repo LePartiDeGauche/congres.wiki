@@ -3,11 +3,16 @@ DataBase
 
 To update schema we use doctrine-migration,
 Don't use 
+
     app/console doctrine:schema:update
+
 to update your schema,
 instead, use : 
+
     app/console doctrine:migration:diff
+
 and 
+
     app/console doctrine:migration:migrate
 
 Push only migrations class that does not break the production schema !
